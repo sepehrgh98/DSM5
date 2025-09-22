@@ -1,0 +1,57 @@
+=== SLURM Job Started ===
+Tue Aug 19 06:20:13 AM EDT 2025
+Modules loaded.
+Conda environment activated.
+---- CUDA Version ----
+Torch CUDA Version: 12.6
+CUDA Available: True
+CUDA Device Count: 1
+---- NVIDIA-SMI Output ----
+Tue Aug 19 06:20:19 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.163.01             Driver Version: 550.163.01     CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:C1:00.0 Off |                   On |
+| N/A   40C    P0            246W /  500W |   19982MiB /  81920MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |                     Memory-Usage |        Vol|      Shared           |
+|      ID  ID  Dev |                       BAR1-Usage | SM     Unc| CE ENC DEC OFA JPG    |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  0    6   0   0  |              13MiB / 19968MiB    | 14      0 |  1   0    1    0    0 |
+|                  |                 0MiB / 32767MiB  |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Device set to use cuda:0
+[INFO] Loading model...
+[INFO] Model loaded successfully.
+Model max length: 512
+
+📄 [FILE] Processing: test.jsonl
+[INFO] 2 disorders found!
+Entries in test.jsonl:   0%|          | 0/2 [00:00<?, ?it/s]                                                            Entries in test.jsonl:   0%|          | 0/2 [00:00<?, ?it/s]Your max_length is set to 256, but your input_length is only 74. Since this is a summarization task, where outputs shorter than the input are typically wanted, you might consider decreasing max_length manually, e.g. summarizer('...', max_length=37)
+Both `max_new_tokens` (=256) and `max_length`(=256) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Entries in test.jsonl:  50%|█████     | 1/2 [00:03<00:03,  3.26s/it]                                                                    Entries in test.jsonl:  50%|█████     | 1/2 [00:03<00:03,  3.26s/it]Your max_length is set to 256, but your input_length is only 71. Since this is a summarization task, where outputs shorter than the input are typically wanted, you might consider decreasing max_length manually, e.g. summarizer('...', max_length=35)
+Both `max_new_tokens` (=256) and `max_length`(=256) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Entries in test.jsonl: 100%|██████████| 2/2 [00:04<00:00,  2.01s/it]Entries in test.jsonl: 100%|██████████| 2/2 [00:04<00:00,  2.20s/it]
+[INFO] Chunking complete: 1 chunks
+[INFO] Chunking complete: 1 chunks
+✅ [DONE] Saved: /nfs/speed-scratch/se_gham/DSM5/DSM5/py_dsm/summaries/test_summary.jsonl
+=== SLURM Job Completed ===
+Tue Aug 19 06:20:59 AM EDT 2025

@@ -1,0 +1,34 @@
+=== SLURM Job Started ===
+Sun Aug 17 05:14:30 PM EDT 2025
+Modules loaded.
+Conda environment activated.
+---- CUDA Version ----
+Torch CUDA Version: 12.6
+CUDA Available: True
+CUDA Device Count: 1
+---- NVIDIA-SMI Output ----
+Sun Aug 17 17:14:37 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.163.01             Driver Version: 550.163.01     CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-32GB           Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   25C    P0             21W /  250W |       1MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Device set to use cuda:0
+[INFO] Loading model...
+[INFO] Model loaded successfully.
+=== SLURM Job Completed ===
+Sun Aug 17 05:14:50 PM EDT 2025

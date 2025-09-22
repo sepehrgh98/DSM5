@@ -1,3 +1,8 @@
-pydantic>=2.6
-orjson>=3.9
-python-dotenv>=1.0
+qdrant-client
+sentence-transformers
+torch
+tqdm
+orjson
+pydantic
+python-dotenv
+requests

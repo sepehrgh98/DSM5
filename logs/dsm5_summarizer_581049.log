@@ -1,0 +1,8 @@
+=== SLURM Job Started ===
+Sun Aug 17 01:28:07 PM EDT 2025
+Modules loaded.
+Conda environment activated.
+Device set to use cuda:0
+Loading model...
+=== SLURM Job Completed ===
+Sun Aug 17 01:28:51 PM EDT 2025

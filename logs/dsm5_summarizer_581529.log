@@ -1,0 +1,304 @@
+=== SLURM Job Started ===
+Mon Aug 18 10:17:17 AM EDT 2025
+Modules loaded.
+Conda environment activated.
+---- CUDA Version ----
+Torch CUDA Version: 12.6
+CUDA Available: True
+CUDA Device Count: 1
+---- NVIDIA-SMI Output ----
+Mon Aug 18 10:17:26 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.163.01             Driver Version: 550.163.01     CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla P6                       Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   21C    P0             25W /   90W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Device set to use cuda:0
+[INFO] Loading model...
+[INFO] Model loaded successfully.
+
+[FILE] Processing: anxiety_disorders_dsm5_output.jsonl
+[INFO] 12 disorders found!
+Entries in anxiety_disorders_dsm5_output.jsonl:   0%|          | 0/12 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (3421 > 1024). Running this sequence through the model will result in indexing errors
+Entries in anxiety_disorders_dsm5_output.jsonl:   0%|          | 0/12 [00:00<?, ?it/s]
+[INFO] Number of chunks: 4
+prompt size: 4632
+You are a clinical summarizer. Your job is to summarize each DSM-5 section clearly,
+    focusing on diagnostic criteria, duration, risk factors, differentials, and comorbidities.
+    Respond concisely in a formal, structured clinical style.
+Content:
+Separation Anxiety Disorder
+Diagnostic Criteria
+309.21 (F93.0)
+A. Developmentally inappropriate and excessive fear or anxiety concerning separation from
+those to whom the individual is attached, as evidenced by at least three of the following:
+1. Recurrent excessive distress when anticipating or experiencing separation from
+home or from major attachment figures.
+Separation Anxiety Disorder
+191
+2. Persistent and excessive worry about losing major attachment figures or about pos-
+sible harm to them, such as illness, injury, disasters, or death.
+3. Persistent and excessive worry about experiencing an untoward event (e.g., getting
+lost, being kidnapped, having an accident, becoming ill) that causes separation
+from a major attachment figure.
+4. Persistent reluctance or refusal to go out, away from home, to school, to work, or
+elsewhere because of fear of separation.
+5. Persistent and excessive fear of or reluctance about being alone or without major
+attachment figures at home or in other settings.
+6. Persistent reluctance or refusal to sleep away from home or to go to sleep without
+being near a major attachment figure.
+7. Repeated nightmares involving the theme of separation.
+8. Repeated complaints of physical symptoms (e.g., headaches, stomachaches, nau-
+sea, vomiting) when separation from major attachment figures occurs or is antici-
+pated.
+B. The fear, anxiety, or avoidance is persistent, lasting at least 4 weeks in children and
+adolescents and typically 6 months or more in adults.
+C. The disturbance causes clinically significant distress or impairment in social, aca-
+demic, occupational, or other important areas of functioning.
+D. The disturbance is not better explained by another mental disorder, such as refusing
+to leave home because of excessive resistance to change in autism spectrum disorder;
+delusions or hallucinations concerning separation in psychotic disorders; refusal to go
+outside without a trusted companion in agoraphobia; worries about ill health or other
+harm befalling significant others in generalized anxiety disorder; or concerns about
+having an illness in illness anxiety disorder.
+Diagnostic Features
+The essential feature of separation anxiety disorder is excessive fear or anxiety concerning
+separation from home or attachment figures. The anxiety exceeds what may be expected
+given the person’s developmental level (Criterion A). Individuals with separation anxiety
+disorder have symptoms that meet at least three of the following criteria: They experience
+recurrent excessive distress when separation from home or major attachment figures is an-
+ticipated or occurs (Criterion A1). They worry about the well-being or death of attachment
+figures, particularly when separated from them, and they need to know the whereabouts
+of their attachment figures and want to stay in touch with them (Criterion A2). They also
+worry about untoward events to themselves, such as getting lost, being kidnapped, or
+having an accident, that would keep them from ever being reunited with their major at-
+tachment figure (Criterion A3). Individuals with separation anxiety disorder are reluctant
+or refuse to go out by themselves because of separation fears (Criterion A4). They have
+persistent and excessive fear or reluctance about being alone or without major attachment
+figures at home or in other settings. Children with separation anxiety disorder may be un-
+able to stay or go in a room by themselves and may display “clinging” behavior, staying
+close to or “shadowing” the parent around the house, or requiring someone to be with
+them when going to another room in the house (Criterion A5). They have persistent reluc-
+tance or refusal to go to sleep without being near a major attachment figure or to sleep
+away from home (Criterion A6). Children with this disorder often have difficulty at bed-
+time and may insist that someone stay with them until they fall asleep. During the night,
+they may make their way to their parents’ bed (or that of a significant other, such as a sib-
+ling). Children may be reluctant or refuse to attend camp, to sleep at friends’ homes, or to
+go on errands. Adults may be uncomfortable when traveling independently (e.g., sleeping
+in a hotel room). There may be repeated nightmares in which the content expresses the in-
+192
+Anxiety Disorders
+dividual’s separation anxiety (e.g., destruction of the family
+
+--------------------------------------------
+prompt size: 4780
+You are a clinical summarizer. Your job is to summarize each DSM-5 section clearly,
+    focusing on diagnostic criteria, duration, risk factors, differentials, and comorbidities.
+    Respond concisely in a formal, structured clinical style.
+Content:
+ through fire, murder, or other
+catastrophe) (Criterion A7). Physical symptoms (e.g., headaches, abdominal complaints,
+nausea, vomiting) are common in children when separation from major attachment fig-
+ures occurs or is anticipated (Criterion A8). Cardiovascular symptoms such as palpitations,
+dizziness, and feeling faint are rare in younger children but may occur in adolescents and
+adults.
+The disturbance must last for a period of at least 4 weeks in children and adolescents
+younger than 18 years and is typically 6 months or longer in adults (Criterion B). However,
+the duration criterion for adults should be used as a general guide, with allowance for
+some degree of flexibility. The disturbance must cause clinically significant distress or im-
+pairment in social, academic, occupational, or other important areas of functioning (Cri-
+terion C). 
+Associated Features Supporting Diagnosis
+When separated from major attachment figures, children with separation anxiety disorder
+may exhibit social withdrawal, apathy, sadness, or difficulty concentrating on work or
+play. Depending on their age, individuals may have fears of animals, monsters, the dark,
+muggers, burglars, kidnappers, car accidents, plane travel, and other situations that are
+perceived as presenting danger to the family or themselves. Some individuals become
+homesick and uncomfortable to the point of misery when away from home. Separation
+anxiety disorder in children may lead to school refusal, which in turn may lead to academic
+difficulties and social isolation. When extremely upset at the prospect of separation, chil-
+dren may show anger or occasionally aggression toward someone who is forcing separa-
+tion. When alone, especially in the evening or the dark, young children may report unusual
+perceptual experiences (e.g., seeing people peering into their room, frightening creatures
+reaching for them, feeling eyes staring at them). Children with this disorder may be de-
+scribed as demanding, intrusive, and in need of constant attention, and, as adults, may ap-
+pear dependent and overprotective. The individual’s excessive demands often become a
+source of frustration for family members, leading to resentment and conflict in the family.
+Prevalence
+The 12-month prevalence of separation anxiety disorder among adults in the United States
+is 0.9%–1.9%. In children, 6- to 12-month prevalence is estimated to be approximately 4%.
+In adolescents in the United States, the 12-month prevalence is 1.6%. Separation anxiety
+disorder decreases in prevalence from childhood through adolescence and adulthood and
+is the most prevalent anxiety disorder in children younger than 12 years. In clinical sam-
+ples of children, the disorder is equally common in males and females. In the community,
+the disorder is more frequent in females.
+Development and Course
+Periods of heightened separation anxiety from attachment figures are part of normal early
+development and may indicate the development of secure attachment relationships (e.g.,
+around 1 year of age, when infants may suffer from stranger anxiety). Onset of separation
+anxiety disorder may be as early as preschool age and may occur at any time during child-
+hood and more rarely in adolescence. Typically there are periods of exacerbation and re-
+mission. In some cases, both the anxiety about possible separation and the avoidance of
+situations involving separation from the home or nuclear family (e.g., going away to col-
+lege, moving away from attachment figures) may persist through adulthood. However,
+the majority of children with separation anxiety disorder are free of impairing anxiety dis-
+orders over their lifetimes. Many adults with separation anxiety disorder do not recall a
+childhood onset of separation anxiety disorder, although they may recall symptoms.
+Separation Anxiety Disorder
+193
+The manifestations of separation anxiety disorder vary with age. Younger children are
+more reluctant to go to school or may avoid school altogether. Younger children may not
+express worries or specific fears of definite threats to parents, home, or themselves, and the
+anxiety is manifested only when separation is experienced. As children age, worries
+emerge; these are often worries about specific dangers (e.g., accidents, kidnapping, mug-
+ging, death) or vague concerns about not being reunited with attachment figures. In adults,
+separation anxiety disorder may limit their ability to cope with changes in circumstances
+(e.g., moving, getting married). Adults with the disorder are
+
+--------------------------------------------
+prompt size: 4789
+You are a clinical summarizer. Your job is to summarize each DSM-5 section clearly,
+    focusing on diagnostic criteria, duration, risk factors, differentials, and comorbidities.
+    Respond concisely in a formal, structured clinical style.
+Content:
+ typically overconcerned about
+their offspring and spouses and experience marked discomfort when separated from them.
+They may also experience significant disruption in work or social experiences because of
+needing to continuously check on the whereabouts of a significant other. 
+Risk and Prognostic Factors  
+Environmental.
+Separation anxiety disorder often develops after life stress, especially a
+loss (e.g., the death of a relative or pet; an illness of the individual or a relative; a change of
+schools; parental divorce; a move to a new neighborhood; immigration; a disaster that in-
+volved periods of separation from attachment figures). In young adults, other examples of
+life stress include leaving the parental home, entering into a romantic relationship, and be-
+coming a parent. Parental overprotection and intrusiveness may be associated with sepa-
+ration anxiety disorder.
+Genetic and physiological.
+Separation anxiety disorder in children may be heritable.
+Heritability was estimated at 73% in a community sample of 6-year-old twins, with higher
+rates in girls. Children with separation anxiety disorder display particularly enhanced
+sensitivity to respiratory stimulation using CO2-enriched air.
+Culture-Related Diagnostic Issues
+There are cultural variations in the degree to which it is considered desirable to tolerate
+separation, so that demands and opportunities for separation between parents and chil-
+dren are avoided in some cultures. For example, there is wide variation across countries
+and cultures with respect to the age at which it is expected that offspring should leave the
+parental home. It is important to differentiate separation anxiety disorder from the high
+value some cultures place on strong interdependence among family members.
+Gender-Related Diagnostic Issues
+Girls manifest greater reluctance to attend or avoidance of school than boys. Indirect ex-
+pression of fear of separation may be more common in males than in females, for example,
+by limited independent activity, reluctance to be away from home alone, or distress when
+spouse or offspring do things independently or when contact with spouse or offspring is
+not possible.
+Suicide Risk
+Separation anxiety disorder in children may be associated with an increased risk for sui-
+cide. In a community sample, the presence of mood disorders, anxiety disorders, or sub-
+stance use has been associated with suicidal ideation and attempts. However, this
+association is not specific to separation anxiety disorder and is found in several anxiety
+disorders.
+Functional Consequences of Separation Anxiety Disorder
+Individuals with separation anxiety disorder often limit independent activities away from
+home or attachment figures (e.g., in children, avoiding school, not going to camp, having
+194
+Anxiety Disorders
+difficulty sleeping alone; in adolescents, not going away to college; in adults, not leaving the
+parental home, not traveling, not working outside the home). 
+Differential Diagnosis
+Generalized anxiety disorder.
+Separation anxiety disorder is distinguished from gener-
+alized anxiety disorder in that the anxiety predominantly concerns separation from attach-
+ment figures, and if other worries occur, they do not predominate the clinical picture. 
+Panic disorder.
+Threats of separation may lead to extreme anxiety and even a panic at-
+tack. In separation anxiety disorder, in contrast to panic disorder, the anxiety concerns the
+possibility of being away from attachment figures and worry about untoward events be-
+falling them, rather than being incapacitated by an unexpected panic attack. 
+Agoraphobia.
+Unlike individuals with agoraphobia, those with separation anxiety dis-
+order are not anxious about being trapped or incapacitated in situations from which es-
+cape is perceived as difficult in the event of panic-like symptoms or other incapacitating
+symptoms.
+Conduct disorder.
+School avoidance (truancy) is common in conduct disorder, but anx-
+iety about separation is not responsible for school absences, and the child or adolescent
+usually stays away from, rather than returns to, the home. 
+Social anxiety disorder.
+School refusal may be due to social anxiety disorder (social pho-
+bia). In such instances, the school avoidance is due to fear of being judged negatively by oth-
+ers rather than to worries about being separated from the attachment figures. 
+Posttraumatic stress disorder.
+Fear of separation from loved ones is common after trau-
+matic events such as a disasters, particularly when periods of separation
+
+--------------------------------------------
+prompt size: 3196
+You are a clinical summarizer. Your job is to summarize each DSM-5 section clearly,
+    focusing on diagnostic criteria, duration, risk factors, differentials, and comorbidities.
+    Respond concisely in a formal, structured clinical style.
+Content:
+ from loved ones
+were experienced during the traumatic event. In posttraumatic stress disorder (PTSD), the
+central symptoms concern intrusions about, and avoidance of, memories associated with
+the traumatic event itself, whereas in separation anxiety disorder, the worries and avoid-
+ance concern the well-being of attachment figures and separation from them.
+Illness anxiety disorder.
+Individuals with illness anxiety disorder worry about specific
+illnesses they may have, but the main concern is about the medical diagnosis itself, not
+about being separated from attachment figures.
+Bereavement.
+Intense yearning or longing for the deceased, intense sorrow and emo-
+tional pain, and preoccupation with the deceased or the circumstances of the death are ex-
+pected responses occurring in bereavement, whereas fear of separation from other
+attachment figures is central in separation anxiety disorder.
+Depressive and bipolar disorders.
+These disorders may be associated with reluctance
+to leave home, but the main concern is not worry or fear of untoward events befalling at-
+tachment figures, but rather low motivation for engaging with the outside world. How-
+ever, individuals with separation anxiety disorder may become depressed while being
+separated or in anticipation of separation.
+Oppositional defiant disorder.
+Children and adolescents with separation anxiety disor-
+der may be oppositional in the context of being forced to separate from attachment figures.
+Oppositional defiant disorder should be considered only when there is persistent opposi-
+tional behavior unrelated to the anticipation or occurrence of separation from attachment
+figures.
+Psychotic disorders.
+Unlike the hallucinations in psychotic disorders, the unusual per-
+ceptual experiences that may occur in separation anxiety disorder are usually based on a
+misperception of an actual stimulus, occur only in certain situations (e.g., nighttime), and
+are reversed by the presence of an attachment figure.
+Selective Mutism
+195
+Personality disorders.
+Dependent personality disorder is characterized by an indis-
+criminate tendency to rely on others, whereas separation anxiety disorder involves con-
+cern about the proximity and safety of main attachment figures. Borderline personality
+disorder is characterized by fear of abandonment by loved ones, but problems in identity,
+self-direction, interpersonal functioning, and impulsivity are additionally central to that
+disorder, whereas they are not central to separation anxiety disorder. 
+Comorbidity
+In children, separation anxiety disorder is highly comorbid with generalized anxiety dis-
+order and specific phobia. In adults, common comorbidities include specific phobia,
+PTSD, panic disorder, generalized anxiety disorder, social anxiety disorder, agoraphobia,
+obsessive-compulsive disorder, and personality disorders. Depressive and bipolar disor-
+ders are also comorbid with separation anxiety disorder in adults.
+
+--------------------------------------------
+=== SLURM Job Completed ===
+Mon Aug 18 10:17:41 AM EDT 2025

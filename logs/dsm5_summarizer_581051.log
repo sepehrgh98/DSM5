@@ -1,0 +1,53 @@
+=== SLURM Job Started ===
+Sun Aug 17 01:39:22 PM EDT 2025
+Modules loaded.
+Conda environment activated.
+---- CUDA Version ----
+Torch CUDA Version: 12.6
+CUDA Available: True
+CUDA Device Count: 1
+---- NVIDIA-SMI Output ----
+Sun Aug 17 13:39:31 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.163.01             Driver Version: 550.163.01     CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-32GB           Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   27C    P0             32W /  250W |       1MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Device set to use cuda:0
+/nfs/speed-scratch/se_gham/DSM5/DSM5/py_dsm
+Loading model...
+Model loaded successfully.
+Processing anxiety_disorders_dsm5_output.jsonl...
+0it [00:00, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (3494 > 1024). Running this sequence through the model will result in indexing errors
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+This is a friendly reminder - the current text generation call will exceed the model's predefined maximum length (2048). Depending on the model, you may observe exceptions, performance degradation, or nothing at all.
+1it [00:12, 12.80s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+2it [00:16,  7.41s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+3it [00:24,  7.50s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+4it [00:32,  7.79s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+5it [00:40,  7.96s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+6it [00:46,  7.12s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+7it [00:52,  6.96s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+8it [00:58,  6.62s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+9it [01:04,  6.45s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+10it [01:09,  5.85s/it]You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+11it [01:11,  4.67s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+12it [01:13,  3.83s/it]12it [01:13,  6.09s/it]
+Saved summarized file: /nfs/speed-scratch/se_gham/DSM5/DSM5/py_dsm/summaries/anxiety_disorders_dsm5_output_summary.jsonl
+=== SLURM Job Completed ===
+Sun Aug 17 01:40:59 PM EDT 2025

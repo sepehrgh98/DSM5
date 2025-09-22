@@ -1,0 +1,89 @@
+=== SLURM Job Started ===
+Tue Aug 19 06:01:24 AM EDT 2025
+Modules loaded.
+Conda environment activated.
+---- CUDA Version ----
+Torch CUDA Version: 12.6
+CUDA Available: True
+CUDA Device Count: 1
+---- NVIDIA-SMI Output ----
+Tue Aug 19 06:01:30 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.163.01             Driver Version: 550.163.01     CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:C1:00.0 Off |                   On |
+| N/A   32C    P0            155W /  500W |    6466MiB /  81920MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |                     Memory-Usage |        Vol|      Shared           |
+|      ID  ID  Dev |                       BAR1-Usage | SM     Unc| CE ENC DEC OFA JPG    |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  0    4   0   0  |              25MiB / 19968MiB    | 28      0 |  2   0    1    0    0 |
+|                  |                 0MiB / 32767MiB  |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Device set to use cuda:0
+[INFO] Loading model...
+[INFO] Model loaded successfully.
+Max tokens: 2048
+
+📄 [FILE] Processing: anxiety_disorders_dsm5_output.jsonl
+[INFO] 12 disorders found!
+Entries in anxiety_disorders_dsm5_output.jsonl:   0%|          | 0/12 [00:00<?, ?it/s]                                                                                      Entries in anxiety_disorders_dsm5_output.jsonl:   0%|          | 0/12 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:   8%|▊         | 1/12 [00:17<03:15, 17.75s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:   8%|▊         | 1/12 [00:17<03:15, 17.75s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  17%|█▋        | 2/12 [00:22<01:42, 10.30s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  17%|█▋        | 2/12 [00:22<01:42, 10.30s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  25%|██▌       | 3/12 [00:37<01:51, 12.43s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  25%|██▌       | 3/12 [00:37<01:51, 12.43s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  33%|███▎      | 4/12 [00:53<01:48, 13.54s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  33%|███▎      | 4/12 [00:53<01:48, 13.54s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  42%|████▏     | 5/12 [01:08<01:39, 14.16s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  42%|████▏     | 5/12 [01:08<01:39, 14.16s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  50%|█████     | 6/12 [01:18<01:16, 12.80s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  50%|█████     | 6/12 [01:18<01:16, 12.80s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  58%|█████▊    | 7/12 [01:32<01:05, 13.11s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  58%|█████▊    | 7/12 [01:32<01:05, 13.11s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  67%|██████▋   | 8/12 [01:42<00:48, 12.17s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  67%|██████▋   | 8/12 [01:42<00:48, 12.17s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  75%|███████▌  | 9/12 [01:52<00:34, 11.54s/it]                                                                                              Entries in anxiety_disorders_dsm5_output.jsonl:  75%|███████▌  | 9/12 [01:52<00:34, 11.54s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  83%|████████▎ | 10/12 [02:01<00:21, 10.79s/it]                                                                                               Entries in anxiety_disorders_dsm5_output.jsonl:  83%|████████▎ | 10/12 [02:01<00:21, 10.79s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl:  92%|█████████▏| 11/12 [02:05<00:08,  8.61s/it]                                                                                               Entries in anxiety_disorders_dsm5_output.jsonl:  92%|█████████▏| 11/12 [02:05<00:08,  8.61s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Entries in anxiety_disorders_dsm5_output.jsonl: 100%|██████████| 12/12 [02:08<00:00,  7.05s/it]Entries in anxiety_disorders_dsm5_output.jsonl: 100%|██████████| 12/12 [02:08<00:00, 10.73s/it]
+[INFO] Chunking complete: 2 chunks
+[INFO] Chunking complete: 1 chunks
+[INFO] Chunking complete: 3 chunks
+[INFO] Chunking complete: 3 chunks
+[INFO] Chunking complete: 3 chunks
+[INFO] Chunking complete: 2 chunks
+[INFO] Chunking complete: 3 chunks
+[INFO] Chunking complete: 2 chunks
+[INFO] Chunking complete: 2 chunks
+[INFO] Chunking complete: 2 chunks
+[INFO] Chunking complete: 1 chunks
+[INFO] Chunking complete: 1 chunks
+✅ [DONE] Saved: /nfs/speed-scratch/se_gham/DSM5/DSM5/py_dsm/summaries/anxiety_disorders_dsm5_output_summary.jsonl
+=== SLURM Job Completed ===
+Tue Aug 19 06:03:50 AM EDT 2025
